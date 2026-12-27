@@ -41,21 +41,6 @@ His research interests include <strong>brain-machine interfaces</strong>, <stron
 
 ### 2026
 
-<div class='paper-box' style="display:flex; flex-direction:row-reverse;">
-  <div class='paper-box-image' style="flex:1; margin-left:20px;">
-    <div><img src='images/TransregionalProsthesis.jpg' alt="prosthesis" width="100%"></div>
-  </div>
-  <div class='paper-box-text' markdown="1" style="flex:2;">
-
-  [J6] _Transregional Neural Prostheses: Applications and Computational Tools_
-
-  <strong style="color:#DE3163">Shenghui Wu</strong>, Jose C. Principe, Yiwen Wang.  
-  In IEEE Transactions on Neural Systems and Rehabilitation Engineering (**Invited review paper**). [**Paper**](https://ieeexplore.ieee.org/abstract/document/11625931)  
-  - This review systematizes and defines the **transregional neural prosthesis** as an artificial system that re-establish endogenous neural communication across damaged pathways, and proposes a **computational framework** as a roadmap for future research.
-  </div>
-</div>
-
-
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Nat. Comp. Sci.</div><img src='images/RLPP.png' alt="sym" width="100%"></div></div> -->
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/RLPP.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -69,12 +54,26 @@ His research interests include <strong>brain-machine interfaces</strong>, <stron
 </div>
 </div>
 
+<div class='paper-box' style="display:flex; flex-direction:row-reverse;">
+  <div class='paper-box-image' style="flex:1; margin-left:20px;">
+    <div><img src='images/TransregionalProsthesis.jpg' alt="prosthesis" width="100%"></div>
+  </div>
+  <div class='paper-box-text' markdown="1" style="flex:2;">
+
+  [J6] _Transregional Neural Prostheses: Applications and Computational Tools_
+
+  <strong style="color:#DE3163">Shenghui Wu</strong>, Jose C. Principe, Yiwen Wang.  
+  In IEEE Transactions on Neural Systems and Rehabilitation Engineering (**Invited review paper**). [**Paper**](https://ieeexplore.ieee.org/abstract/document/11625931)  
+  - This review systematizes and defines the **transregional neural prosthesis** as an artificial system that re-establishes endogenous neural communication across damaged pathways, and proposes a **computational framework** as a roadmap for future research.
+  </div>
+</div>
+
 * [C12] Xingjian Li, Yiwen Wang, Zixu Wang, Mingyi Wang, Xiang Zhang, <strong style="color:#DE3163">Shenghui Wu (Corresponding)</strong>. *Extracting Downstream Synchronized Neural Activity from Upstream Field Potentials*. In Proceedings of 2026 48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), pp. 7747–7750. 🔗 [[Paper]](https://ieeexplore.ieee.org/document/11228048/)
 
 - [C13] Song Kang, <strong style="color:#DE3163">Shenghui Wu</strong>, Mingdong Li, Zixu Wang, Ziyi Wang, Yiwen Wang. *Evoking Behavior-Oriented Neural Population Patterns by Intracortical Microstimulation*. In Proceedings of 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 🔗 [[Paper]](https://ieeexplore.ieee.org/abstract/document/11788487)
 
 ### 2025
-  - [C7] Zhiwei Song, <strong style="color:#DE3163">Shenghui Wu</strong>, Taiyan Zhou, Yiwen Wang. _Extracting Preserved Neural Latent Dynamics Across Tasks using Convolutional Transformer-based Variational Autoendecoder_. In Proceedings of 2025 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC). 🔗[[Paper]](https://ieeexplore.ieee.org/document/11251780/)
+  - [C7] Zhiwei Song, <strong style="color:#DE3163">Shenghui Wu</strong>, Taiyan Zhou, Yiwen Wang. _Extracting Preserved Neural Latent Dynamics Across Tasks using Convolutional Transformer-based Variational Autoencoder_. In Proceedings of 2025 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC). 🔗[[Paper]](https://ieeexplore.ieee.org/document/11251780/)
   - [C8] <strong style="color:#DE3163">Shenghui Wu</strong>, Xiang Zhang, Yiwen Wang. _Behavior-Reinforced Latent Alignment for Generating Functional Neural Spike Patterns_. In Proceedings of 2025 International Joint Conference on Neural Networks (IJCNN). 🔗[[Paper]](https://ieeexplore.ieee.org/document/11228048/)
   - [C9] Ziyi Wang, <strong style="color:#DE3163">Shenghui Wu</strong>, Yiwen Wang. _Decomposing Behavior-Irrelevant Neural Latent States Via Transformer-Based VAE with Total Correlation Regularization_. In Proceedings of 2025 12th International IEEE/EMBS Conference on Neural Engineering (NER). 🔗[[Paper]](https://ieeexplore.ieee.org/abstract/document/11588912)
   - [C10] Zixu Wang, <strong style="color:#DE3163">Shenghui Wu</strong>, Xiang Zhang, Yiwen Wang. _Modeling Task-Related Neural Correlations with a Kernel Least Square Point Process Filter_. In Proceedings of 2025 12th International IEEE/EMBS Conference on Neural Engineering (NER). 🔗[[Paper]](https://ieeexplore.ieee.org/abstract/document/11589027)
