@@ -56,7 +56,7 @@ His research interests include <strong>brain-machine interfaces</strong>, <stron
 
 <div class='paper-box' style="display:flex; flex-direction:row-reverse;">
   <div class='paper-box-image' style="flex:1; margin-left:20px;">
-    <div><img src='images/TransregionalProsthesis.jpg' alt="prosthesis" width="100%"></div>
+    <div><a class="image-popup" href="images/TransregionalProsthesis.jpg" aria-label="Enlarge Transregional neural prosthesis figure"><img src="images/TransregionalProsthesis.jpg" alt="Transregional neural prosthesis" width="100%" style="cursor:zoom-in;"></a></div>
   </div>
   <div class='paper-box-text' markdown="1" style="flex:2;">
 
