@@ -25,9 +25,10 @@ His research interests include <strong>brain-machine interfaces</strong>, <stron
 
 
 # 🔥 News
-- *2026.08.25*: &nbsp; I am invited to present at the Young Investigator Colloquiums (YIC) on the APSN-FAONS-HKSN Neuroscience conference 2026!
+- *2026.11.03*: I am invited to give an ECE research seminar at the University of Sydney.
+- *2026.08.25*: &nbsp; I am invited to present at the Young Investigator Colloquiums (YIC) at the APSN-FAONS-HKSN Neuroscience conference 2026.
 - *2026.06.26*: &nbsp; One paper is accepted by SMC 2026.
-- *2026.06.12*: &nbsp; I am awarded the Best Student Oral Presentation Finalist in SSNR2026.
+- *2026.06.12*: &nbsp; I am awarded Best Student Oral Presentation Finalist at SSNR2026.
 - *2026.06.10*: &nbsp; One paper is selected for oral presentation at EMBC 2026.
 - *2026.03.27*: &nbsp; Our work was selected for the [2026 Brain Machine Interfaces Innovation Achievements at the Zhongguancun Forum (中关村论坛) held on March 27th](https://news.qq.com/rain/a/20260328A02OC600).
 - *2026.02.26*: &nbsp; Our work on behavior-reinforced spike generation has been selected as a featured article and the cover story of *Nature Computational Science*!
@@ -67,6 +68,10 @@ His research interests include <strong>brain-machine interfaces</strong>, <stron
 - The study presents a generative spike-based framework to re-establish functional connectivity across pathway-damaged brain regions, enabling biomimetic neural prostheses and closed-loop brain stimulation.
 </div>
 </div>
+
+* [C12] Xingjian Li, Yiwen Wang, Zixu Wang, Mingyi Wang, Xiang Zhang, <strong style="color:#DE3163">Shenghui Wu (Corresponding)</strong>. *Extracting Downstream Synchronized Neural Activity from Upstream Field Potentials*. In Proceedings of 2026 48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), pp. 7747–7750. 🔗 [[Paper]](https://ieeexplore.ieee.org/document/11228048/)
+
+- [C13] Song Kang, <strong style="color:#DE3163">Shenghui Wu</strong>, Mingdong Li, Zixu Wang, Ziyi Wang, Yiwen Wang. *Evoking Behavior-Oriented Neural Population Patterns by Intracortical Microstimulation*. In Proceedings of 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 🔗 [[Paper]](https://ieeexplore.ieee.org/abstract/document/11788487)
 
 ### 2025
   - [C7] Zhiwei Song, <strong style="color:#DE3163">Shenghui Wu</strong>, Taiyan Zhou, Yiwen Wang. _Extracting Preserved Neural Latent Dynamics Across Tasks using Convolutional Transformer-based Variational Autoendecoder_. In Proceedings of 2025 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC). 🔗[[Paper]](https://ieeexplore.ieee.org/document/11251780/)
